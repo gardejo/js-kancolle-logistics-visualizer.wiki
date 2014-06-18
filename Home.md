@@ -10,12 +10,12 @@ Table of Contents
 -----------------
 
 * Home (This page)
-    * [Feature](#Feature)
-    * [Contents of the Distribution](#Contents-of-the-Distribution)
-    * [Installation](#Installation)
-    * [Uninstallation](#Uninstallation)
-    * [Environment](#Environment)
-    * [Dependencies](#Dependencies)
+    * [Feature](#feature)
+    * [Contents of the Distribution](#contents-of-the-distribution)
+    * [Installation](#installation)
+    * [Uninstallation](#uninstallation)
+    * [Environment](#environment)
+    * [Dependencies](#dependencies)
 * ...
 
 
