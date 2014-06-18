@@ -3,7 +3,7 @@ KanColle Logistics Visualizer
 
 This Wiki describe [*KanColle Logistics Visualizer*](https://github.com/gardejo/js-kancolle-logistics-visualizer) in detail.
 
-Note: [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-ja) is available. （[日本語版](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-ja)があります）
+Note: [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home:ja) is available. （[日本語版](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home:ja)があります）
 
 
 Table of Contents
