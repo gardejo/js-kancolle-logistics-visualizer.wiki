@@ -1,0 +1,112 @@
+KanColle Logistics Visualizer
+=============================
+
+この文書は、[*KanColle Logistics Visualizer（艦これ 兵站図示儀）*](https://github.com/gardejo/js-kancolle-logistics-visualizer)についての説明書です。
+
+Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki) is (partially) available.
+
+
+目次
+----
+
+* 基本文書（この文書です）
+    * [特長](#%E7%89%B9%E9%95%B7)
+    * [配布物の内容](#%E9%85%8D%E5%B8%83%E7%89%A9%E3%81%AE%E5%86%85%E5%AE%B9)
+    * [環境](#%E7%92%B0%E5%A2%83)
+    * [依存関係](#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82)
+    * [インストール](#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+    * [アンインストール](#%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+* [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-ja)
+* [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-ja)
+* [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-ja)
+* [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-ja)
+* [質疑応答](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Questions-and-Answers-ja)
+
+
+特長
+----
+
+...
+
+
+配布物の内容
+------------
+
+このプログラムを構成するすべてのファイルは、以下の通りです。
+
+...
+
+いずれも、文字コードはUTF-8（BOM付き）・改行コードはCR+LFです。これは、Windowsのメモ帳（notepad.exe）で編集されることを考慮したためです。
+
+
+環境
+----
+
+以下の内容を心に留めておいてください。
+
+* このシステムは *WSH（Windows Script Host）* 環境で稼働します。ゲスト言語は *JScript* です（ *JavaScript* ではありません）。
+* 以下の環境での稼働実績があります。
+    * Windows XP Professional （32ビット, 日本語版） + SP3
+        * 註: Microsoftのサポートが終了しているので、使用しないでください。
+    * Windows Vista Home Premium （32ビット, 日本語版） + SP1
+    * Windows 7 Ultimate （64ビット, 日本語版） + SP1
+    * Windows 8.1 Professional （32ビット, 日本語版）
+    * Windows 8.1 Professional （64ビット, 日本語版）
+* 最新の *ECMAScript* との仕様の相違点を吸収するため、橋渡し用のライブラリーとして `lib/kclv.polyfill.js` を同梱しています。
+* *ECMAScript* 仕様に準拠している（つもりな）ので、一部の *ActiveX* 系の処理を書き換えれば、 *node.js* で稼働することも不可能ではありません。
+* なお、このスクリプト実行時や、出力されたグラフ ファイルの閲覧時には、外部スクリプト ライブラリーの読み込みのために、インターネットに接続されている必要があります。
+
+
+依存関係
+--------
+
+このシステムは以下の外部スクリプト ライブラリーを使います。
+
+* 以下のライブラリーはこのシステムの実行時にCDNから自動的にダウンロードされます。
+    * [JSON2](http://cdnjs.cloudflare.com/ajax/libs/json2/20130526/json2.min.js)
+    * [JsRender](http://cdn.jsdelivr.net/jsrender/1.0.0beta/jsrender.min.js)
+* 以下のライブラリーはグラフ ファイルの閲覧時に自動的にダウンロードされます。
+    * [Google Visualization API](https://developers.google.com/chart/interactive/docs/reference)
+
+
+インストール
+------------
+
+このシステムのインストール方法は以下の通りです。
+
+1. お使いのWindows環境に *WSH（Windows Script Host）* コンポーネントが存在しなければ、[Microsoftのウェブサイト](http://www.microsoft.com/ja-jp/search/DownloadResults.aspx?q=Windows%20Script%20Host)からダウンロードしてインストールしてください。
+    * ほとんどの場合は予め存在されていますので、この手順は不要です。
+    * 判らなければ、この手順は一旦飛ばしてください。
+2. 配布物（圧縮ファイル）を適当な場所へ展開（解凍）します。
+3. **説明書ファイル `help.html` を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
+    * 入力するログ ファイルの位置や、出力するグラフの種類・詳細などを設定します。
+
+おすすめの配置を以下に示します。配布物に含まれる設定ファイルの見本でも、これを想定しています。
+
+```
+C:\path\to\kancolle\
+   KCLV\
+       visualizer.wsf
+       ...
+   KCRDB\
+       KCRDB.exe
+       KCRDB-materialhistory.log
+       KCRDB-ships.csv
+       ...
+   logbook\
+       logbook.jar
+       資材ログ.csv
+       艦娘一覧.csv
+       ...
+```
+
+
+アンインストール
+----------------
+
+このシステムのアンインストール方法は以下の通りです。
+
+1. インストールしたディレクトリー（フォルダー）を削除します。これだけで完了です。
+    * レジストリーは一切触れていませんので、ご安心ください。
+    * グラフ ファイルは、初期設定ではインストールしたディレクトリー（フォルダー）配下の `chart` ディレクトリー（フォルダー）に出力されています。これらが必要な場合は、別の場所に退避してください。
+    * グラフ ファイルの出力先を設定ファイル `configuration.json` で変更していて、それらが不要な場合は、それらも併せて削除してください。
