@@ -1,0 +1,89 @@
+KanColle Logistics Visualizer
+=============================
+
+This Wiki describe [*KanColle Logistics Visualizer*](https://github.com/gardejo/js-kancolle-logistics-visualizer) in detail.
+
+Note: [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-ja) is available. （[日本語版](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-ja)があります）
+
+
+Table of Contents
+-----------------
+
+* Home (This page)
+    * [Feature](#Feature)
+    * [Contents of the Distribution](#Contents-of-the-Distribution)
+    * [Installation](#Installation)
+    * [Uninstallation](#Uninstallation)
+    * [Environment](#Environment)
+    * [Dependencies](#Dependencies)
+* ...
+
+
+Feature
+-------
+
+...
+
+
+Contents of the Distribution
+----------------------------
+
+It describes contents of the distribution file.
+
+...
+
+
+Installation
+------------
+
+To install this system,
+
+1. If your Windows environment has no *WSH (Windows Script Host)* component, download it via [website of Microsoft](http://www.microsoft.com/en-us/search/DownloadResults.aspx?q=Windows%20Script%20%20Host) and install it.
+    * Since it was built beforehand, the process is almost always not necessary.
+    * If you do not understand it, skip the process for a while.
+2. Decompress the distribution (compressed file) into suitable location.
+3. Configure right the `configuration.json`, the configuration file. Please **refer to `help.html`, documentation** , for more details .
+    * Configure a location of log files which input to, kinds and details of a chart wihch output to, etc.
+
+...
+
+
+Uninstallation
+--------------
+
+To uninstall this system,
+
+1. Remove installed directory (folder). That is it for the uninstllation.
+    * Please be assured of the process. The system does not touch your registry.
+    * Chart files are outputted to `chart` directory (folder) under the installed directory (folder), in default configuration. If you need it, please save it to another location.
+    * If you change the output location of charts by `configuration.json`, the configuration file, and if you do not need it, please remove also it.
+
+
+Environment
+-----------
+
+Please keep in mind below:
+
+* The system runs on *WSH (Windows Script Host)* environment on Microsoft Windows. A guest language is (not *JavaScript* but) *JScript* .
+* I demonstrate this system in environments below:
+    * Windows XP Professional (32bit, Japanese edition) + SP3
+        * Note: Since it is goes to end of life, do not use it.
+    * Windows Vista Home Premium (32bit, Japanese edition) + SP1
+    * Windows 7 Ultimate (64bit, Japanese edition) + SP1
+    * Windows 8.1 Professional (32bit, Japanese edition)
+    * Windows 8.1 Professional (64bit, Japanese edition)
+* The system includes `lib/kclv.polyfill.js`, a bridge library, to absove the difference of specification between it and the latest ECMAScript.
+* Since the system is/maybe compliant with the specification of latest ECMAScript, that you run it at *node.js* is not impossible, if you rewrite some processes about *ActiveX* .
+* Your environment should be connected to the Internet for loading external libraries, when you run the system and you browse a outputted chart file.
+
+
+Dependencies
+------------
+
+The system uses external script libraries below:
+
+* These libraries will be downloaded automatically when running the system.
+    * [JSON2](http://cdnjs.cloudflare.com/ajax/libs/json2/20130526/json2.min.js)
+    * [JsRender](http://cdn.jsdelivr.net/jsrender/1.0.0beta/jsrender.min.js)
+* This library will be downloaded automaticallly when browsing a chart file.
+    * [Google Visualization API](https://developers.google.com/chart/interactive/docs/reference)
