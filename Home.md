@@ -43,7 +43,7 @@ To install this system,
     * If you do not understand it, skip the process for a while.
 2. Decompress the distribution (compressed file) into suitable location.
 3. Configure right the `configuration.json`, the configuration file. Please **refer to the [Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration) page** for more details .
-    * Configure a location of log files which input to, kinds and details of a chart wihch output to, etc.
+    * Configure a location of log files which input to, kinds and details of a chart which output to, etc.
 
 ...
 
@@ -53,7 +53,7 @@ Uninstallation
 
 To uninstall this system,
 
-1. Remove installed directory (folder). That is it for the uninstllation.
+1. Remove installed directory (folder). That is it for the uninstallation.
     * Please be assured of the process. The system does not touch your registry.
     * Chart files are outputted to `chart` directory (folder) under the installed directory (folder), in default configuration. If you need it, please save it to another location.
     * If you change the output location of charts by `configuration.json`, the configuration file, and if you do not need it, please remove also it.
@@ -72,7 +72,7 @@ Please keep in mind below:
     * Windows 7 Ultimate (64bit, Japanese edition) + SP1
     * Windows 8.1 Professional (32bit, Japanese edition)
     * Windows 8.1 Professional (64bit, Japanese edition)
-* The system includes `lib/kclv.polyfill.js`, a bridge library, to absove the difference of specification between it and the latest ECMAScript.
+* The system includes `lib/kclv.polyfill.js`, a bridge library, to absorb the difference of specification between it and the latest ECMAScript.
 * Since the system is/maybe compliant with the specification of latest ECMAScript, that you run it at *node.js* is not impossible, if you rewrite some processes about *ActiveX* .
 * Your environment should be connected to the Internet for loading external libraries, when you run the system and you browse a outputted chart file.
 
@@ -85,5 +85,5 @@ The system uses external script libraries below:
 * These libraries will be downloaded automatically when running the system.
     * [JSON2](http://cdnjs.cloudflare.com/ajax/libs/json2/20130526/json2.min.js)
     * [JsRender](http://cdn.jsdelivr.net/jsrender/1.0.0beta/jsrender.min.js)
-* This library will be downloaded automaticallly when browsing a chart file.
+* This library will be downloaded automatically when browsing a chart file.
     * [Google Visualization API](https://developers.google.com/chart/interactive/docs/reference)
