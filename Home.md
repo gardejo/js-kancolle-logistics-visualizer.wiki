@@ -24,6 +24,49 @@ Feature
 
 ...
 
+### Gallery
+
+#### Materials Chart
+
+##### Line Chart of History of Resources (Fuel, Ammo, Steel and Bauxite) + Instant Repair
+
+![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
+
+##### Line Chart of History of Consumables (Instant Repair, Instant Construction and Development Material)
+
+![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Consumables.png)
+
+##### Weekly Candlestick Chart of Development Material
+
+![Candlestick chart of weekly fluctuations of development material](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Development,Weekly.png)
+
+##### Daily Candlestick Chart of Fuel
+
+![Candlestick chart of daily fluctuations of fuel](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Fuel,Daily.png)
+
+
+#### Ships (Combined Fleet Girls) Chart
+
+##### Histogram of Levels of Ships
+
+![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Histogram.Levels.png)
+
+##### Scatter Chart of Levels of Ships (Ascendant of Arrival)
+
+![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Arrival.png)
+
+##### Scatter Chart of Levels of Ships (Descendant of Experience Points)
+
+![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Experiences.png)
+
+##### Scatter Chart of Experience Points of Ships (Ascendant of Arrival)
+
+![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Arrival.png)
+
+##### Scatter Chart of Experience Points of Ships (Descendant of Experience Points)
+
+![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Experiences.png)
+
 
 Contents of the Distribution
 ----------------------------
