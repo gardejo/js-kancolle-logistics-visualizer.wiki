@@ -69,7 +69,7 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 #### グラフを色々いじりたいです。
 
-よくある調整点は[設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration:ja)で微調整できます。
+よくある調整点は[設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))で微調整できます。
 
 * グラフの縦軸（資材の数量や、艦娘の練度など）や横軸（日時や、艦娘の並び順など）の上限と下限
 * 補助線の数
@@ -148,7 +148,7 @@ Google Visualization APIの[解説書](https://developers.google.com/chart/inter
 
 #### `Syntax error`と警告されます。
 
-[設定ファイルの文法]((https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration:ja))が間違っています。
+[設定ファイルの文法](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))が間違っています。
 
 誤りの箇所を特定し、それを直してください。
 
@@ -239,7 +239,7 @@ Google Visualization APIの[解説書](https://developers.google.com/chart/inter
 
 バグのご報告や機能拡張のご提案は、 *[問題追跡システム](https://github.com/gardejo/js-kancolle-logistics-visualizer/issues)* で承ります。
 
-当該内容が事前に[Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home:ja)で言及されているかを確認いただけると幸いです。
+当該内容が事前に[Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))で言及されているかを確認いただけると幸いです。
 
 訳註: オープン ソース ソフトウェアの世界は（不本意ながら[エスペラント](https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88)ではなく）英語が共通語です。できるだけ英語でお書きください。
 

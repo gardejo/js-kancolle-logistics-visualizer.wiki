@@ -3,7 +3,7 @@
 
 * 設定ファイルは[JSON (JavaScript Object Notation)](https://ja.wikipedia.org/wiki/JavaScript_Object_Notation)という書式で、テキスト ファイルとして保存します。
 * 初期設定では、本体（Windowsスクリプト ファイル`visualizer.wsf`）と同じディレクトリー（フォルダー）に`configuration.json`という名前のファイルを読み込みます。
-    * [コマンド ライン オプション](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line:ja)`/configuration`で、別のファイルを読み込むこともできます。
+    * [コマンド ライン オプション](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line-(ja))`/configuration`で、別のファイルを読み込むこともできます。
     * 本体（Windowsスクリプト ファイル`visualizer.wsf`）を書き換えることで、別のファイルを読み込むこともできます。
         * ジョブID`visualize`のリソース`configuration`で、ファイルのパスを指定します。カレント ディレクトリーからの相対パス、または絶対パスで指定します。
 * 設定ファイルの文字コードはUTF-8です。BOM (Byte Order Mark)は付与してもしなくても構いません。
@@ -59,7 +59,7 @@ directives: [
 
 **任意指定** という記載のない設定項目は、全て必須指定です。
 
-* <span id="directives">`directives`</span>: システムに対する命令群の設定です。この設定は[ジョブの引数](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line:ja#xxx)によって上書きされます。
+* <span id="directives">`directives`</span>: システムに対する命令群の設定です。この設定は[ジョブの引数](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line-(ja)#xxx)によって上書きされます。
     * <span id="directives.*.ignore">`directives.*.ignore` **任意指定**</span>
         * この命令の処理を飛ばすかどうかを指定します。多くの命令を予め設定ファイルに記載しておいて、必要な命令のみを有効にするための設定です。コメント アウトの代わりに使用できます。
         * 型: `boolean`
@@ -83,11 +83,11 @@ directives: [
             * `"Candlestick"`でローソク足グラフ
             * `"Scatter"`で散布図
             * `"Histogram"`でヒストグラム
-        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart:ja#xxx)を確認してください。
+        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja)#xxx)を確認してください。
     * `directives.*.option`
         * グラフの詳細を指定します。
         * 型: `string`または`Array.<string>`（文字列を要素として持つ配列）
-            * 詳細は[グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart:ja)を確認してください。
+            * 詳細は[グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja))を確認してください。
 * `notice`
     * ジョブ（一連の処理）の実行完了時に通知するかどうかを指定します。
         * 通知内容は、[`directives`](#directives) のJSON表現です。

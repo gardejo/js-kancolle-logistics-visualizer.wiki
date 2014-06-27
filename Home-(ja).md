@@ -16,11 +16,11 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * [依存関係](#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82)
     * [インストール](#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
     * [アンインストール](#%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
-* [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations:ja)
-* [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations:ja)
-* [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts:ja)
-* [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines:ja)
-* [質疑応答](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Questions-and-Answers:ja)
+* [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))
+* [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-(ja))
+* [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja))
+* [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja))
+* [質疑応答](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Questions-and-Answers-(ja))
 
 
 特長
@@ -78,7 +78,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * ほとんどの場合は予め存在されていますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
 2. 配布物（圧縮ファイル）を適当な場所へ展開（解凍）します。
-3. **[説明書](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration:ja)を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
+3. **[説明書](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
     * 入力するログ ファイルの位置や、出力するグラフの種類・詳細などを設定します。
 
 おすすめの配置を以下に示します。配布物に含まれる設定ファイルの見本でも、これを想定しています。
