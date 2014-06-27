@@ -34,7 +34,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 
 ##### 基本資材（燃料・弾薬・鋼材・ボーキサイト）と高速修復材の折れ線グラフ
 
-![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
+![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
 
 ##### 消耗品（高速修復材・高速建造材・開発資材）の折れ線グラフ
 
