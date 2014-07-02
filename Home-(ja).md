@@ -20,7 +20,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 * [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-(ja))（記述中）
 * [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja))（記述中）
 * [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja))（記述中）
-* [質疑応答](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Questions-and-Answers-(ja))
+* [FAQ（よくある質問と回答）](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/FAQ-(ja))
 
 
 特長
