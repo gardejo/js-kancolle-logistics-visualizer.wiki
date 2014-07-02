@@ -369,10 +369,10 @@ directives: [
             * 題名の接尾辞（経験値）を指定します。
             * 型: `string`
         * `legend.*.Ships.classification.*`
-            * 艦種略号のラベルを指定します。
+            * 艦種名のラベルを指定します。
             * 型: `string`
         * `legend.*.Ships.abbreviation.*`
-            * 艦種名のラベルを指定します。
+            * 艦種略号のラベルを指定します。
             * 型: `string`
 
 
