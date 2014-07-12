@@ -83,6 +83,18 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 「よくある調整点」入りさせたい内容がありましたら、是非教えてください。
 
 
+#### グラフの大きさ（サイズ）を固定したいです。
+
+[`template/chart.css`](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/template/chart.css)で指定できます。例えば、横480ピクセル・縦480ピクセルに固定する場合は、以下のように指定します。
+
+```
+#chart {
+    width  : 640px,
+    height : 480px
+}
+```
+
+
 #### グラフを色々なことに使ってもいいですか？
 
 [使用許諾書](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/LICENSE)に記載している通り、ご自由にお使いいただけます。例えば、
