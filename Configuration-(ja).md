@@ -67,10 +67,11 @@ directives: [
             * `false`で処理します（処理を飛ばしません）。
         * このキーが存在しない場合や、`null`を指定した場合には、`false`を指定したものとして取り扱われます。
     * `directives.*.agent`
-        * 入力として用いるログ ファイルを生成したエージェントを指定します。
+        * 入力として用いるログ ファイルを生成したエージェント（専用ブラウザーやプロキシーなど）を指定します。
         * 型: `string`
             * `"Logbook"`で *航海日誌*
             * `"KCRDB"`で *KCRDB*
+            * `"SandanshikiKanpan"`で *三段式甲板*
     * `directives.*.relation`
         * グラフ化する情報の種類を指定します。
         * 型: `string`
@@ -83,11 +84,11 @@ directives: [
             * `"Candlestick"`でローソク足グラフ
             * `"Scatter"`で散布図
             * `"Histogram"`でヒストグラム
-        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja)#xxx)を確認してください。
+        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は<del>[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja)#xxx)</del>[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
     * `directives.*.option`
         * グラフの詳細を指定します。
         * 型: `string`または`Array.<string>`（文字列を要素として持つ配列）
-            * 詳細は[グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja))を確認してください。
+            * 詳細は<del>[グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja))</del>[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
 * `notice`
     * ジョブ（一連の処理）の実行完了時に通知するかどうかを指定します。
         * 通知内容は、[`directives`](#directives) のJSON表現です。
@@ -131,6 +132,7 @@ directives: [
         * 型: `number`
             * 例: `7`（7日分）, `30`（30日分）
         * `null`の場合、下記の [`relation.inception`](#relation.inception)と [`relation.expiration`](#relation.expiration)で明示的に指定します。
+            * なお、全期間を指定したい場合には、この`relation.duration`と、`relation.inception`と、`relation.exception`の全てを`null`に指定します。
         * 小数点以下を指定した場合は、値が整数に切り上げられます（ [`Date#setDate()`](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date/setDate)の仕様によります）。
     * <span id="relation.inception">`relation.inception`</span>: **省略可能**
         * グラフに描画する期間の始期を明示的に指定します。
