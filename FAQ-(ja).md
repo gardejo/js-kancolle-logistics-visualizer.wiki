@@ -85,12 +85,12 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 #### グラフの大きさ（サイズ）を固定したいです。
 
-[`template/chart.css`](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/template/chart.css)で指定できます。例えば、横480ピクセル・縦480ピクセルに固定する場合は、以下のように指定します。
+[`template/chart.css`](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/template/chart.css)で指定できます。例えば、横640ピクセル・縦480ピクセルに固定する場合は、以下のように指定します。
 
 ```
 #chart {
-    width  : 640px,
-    height : 480px
+    width  : 640px;
+    height : 480px;
 }
 ```
 
