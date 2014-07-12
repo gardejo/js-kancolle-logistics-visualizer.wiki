@@ -30,17 +30,33 @@ Feature
 
 ##### Line Chart of History of Resources (Fuel, Ammo, Steel and Bauxite) + Instant Repair
 
+* *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+* *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+
 ![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
 
 ##### Line Chart of History of Consumables (Instant Repair, Instant Construction and Development Material)
+
+* *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 
 ![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Consumables.png)
 
 ##### Weekly Candlestick Chart of Development Material
 
+* *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+
 ![Candlestick chart of weekly fluctuations of development material](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Development,Weekly.png)
 
 ##### Daily Candlestick Chart of Fuel
+
+* *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 
 ![Candlestick chart of daily fluctuations of fuel](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Fuel,Daily.png)
 
@@ -49,21 +65,36 @@ Feature
 
 ##### Histogram of Levels of Ships
 
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+
 ![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Histogram.Levels.png)
 
 ##### Scatter Chart of Levels of Ships (Ascendant of Arrival)
+
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 
 ![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Arrival.png)
 
 ##### Scatter Chart of Levels of Ships (Descendant of Experience Points)
 
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+
 ![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Experiences.png)
 
 ##### Scatter Chart of Experience Points of Ships (Ascendant of Arrival)
 
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+
 ![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Arrival.png)
 
 ##### Scatter Chart of Experience Points of Ships (Descendant of Experience Points)
+
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 
 ![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Experiences.png)
 
