@@ -99,8 +99,8 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 
 ##### 艦娘の練度（レヴェル）の散布図（経験値の降順表示）
 
-* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
-* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 
 ![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Experiences.png)
 
