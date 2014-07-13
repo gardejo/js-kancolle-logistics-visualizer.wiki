@@ -13,6 +13,7 @@ Table of Contents
     * [Feature](#feature)
     * [Contents of the Distribution](#contents-of-the-distribution)
     * [Installation](#installation)
+    * [Usage](#usage)
     * [Uninstallation](#uninstallation)
     * [Environment](#environment)
     * [Dependencies](#dependencies)
@@ -120,6 +121,27 @@ To install this system,
     * Configure a location of log files which input to, kinds and details of a chart which output to, etc.
 
 ...
+
+
+Usage
+-----
+
+1. Prepare log files for visualization.
+    * If you use *Logbook*:
+        * Materials log was outputted automatically as `資材ログ.csv`.
+        * Output ships roster manually as `所有艦娘一覧.csv`.
+            * Select `[所有艦娘一覧]` (Roster of owned ships) window - `[ファイル]` (File) menu - `[CSVファイルに保存]` (Output as CSV file) item.
+    * If you use *KCRDB*:
+        * Materials log was outputted automatically as `KCRDB-materialhistory.log`, if you turn on the `[設定]`(Configuration) window - `[ログ1]` (Log 1) tab - `[資源履歴を記録]` (Record materials history) check box.
+        * Output ships roster manually such as `KCRDB-shiplist.csv` by any way of the following:
+            * Turn on the `[CSV出力]` (CSV output) button - `[出力するCSVの選択]` (Select outputting CSV) window - `[所持している艦娘の一覧]` (Roster of owned ships) radio button, and press the `[OK]` button.
+            * Right click `[全艦娘一覧]` (Roster of all ships) window or `[艦娘グループ]` (Ships group) window, and select `[表示中の艦娘一覧をCSVに出力]` (Output displaying ships roster as CSV) item in the context menu.
+    * If you use *Sandanshiki Kanpan*:
+        * Materials logs were outputted automatically as `fuel.0.4.dat`, `bullet.0.4.dat`, `steel.0.4.dat`, `bauxite.0.4.dat`, `burner.0.4.dat`, `bucket.0.4.dat` and `devMaterial.0.4.dat`.
+2. Double click `visualizer.wsf` file.
+3. Open a chart file which outputted to `chart` directory (folder), and browse a chart.
+
+Note: It can be run via the [CLI (Command Line Interface)](https://github.com/gardejo/js-kancolle-logistics-visualizer/Command-Line).
 
 
 Uninstallation

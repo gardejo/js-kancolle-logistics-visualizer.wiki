@@ -15,6 +15,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * [環境](#%E7%92%B0%E5%A2%83)
     * [依存関係](#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82)
     * [インストール](#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+    * [使い方](#%E4%BD%BF%E3%81%84%E6%96%B9)
     * [アンインストール](#%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 * [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))
 * [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-(ja))（記述中）
@@ -177,18 +178,40 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 C:\path\to\kancolle\
    KCLV\
        visualizer.wsf
+       configuration.json
        ...
    KCRDB\
        KCRDB.exe
        KCRDB-materialhistory.log
-       KCRDB-ships.csv
+       KCRDB-shiplist.csv
        ...
    logbook\
        logbook.jar
        資材ログ.csv
-       艦娘一覧.csv
+       所有艦娘一覧.csv
        ...
 ```
+
+
+使い方
+------
+
+1. 処理したいログ ファイルを用意します。
+    * *航海日誌* の場合
+        * `資材ログ.csv`は、自動で出力されています。
+        * `所有艦娘一覧.csv`は、手動で保存してください。
+            * `[所有艦娘一覧]`ウィンドウの`[ファイル]`メニューから`[CSVファイルに保存]`アイテムを選択する
+    * *KCRDB* の場合
+        * 資材ログ`KCRDB-materialhistory.log`は、`[設定]`ウィンドウ - `[ログ1]`タブ - `[資源履歴を記録]`チェック ボックスをオンにすれば、自動で出力されます。
+        * 所有艦娘一覧は、以下のいずれかの手段で、`KCRDB-shiplist.csv`などの名前で手動で保存してください。
+            * `[CSV出力]`ボタン - `[出力するCSVの選択]`ウィンドウで`[所持している艦娘の一覧]`ラジオ ボタンをオンにして`[OK]`ボタンを押下する
+            * `[全艦娘一覧]`ウィンドウまたは`[艦娘グループ]`ウィンドウを右クリックし、コンテキスト メニューから`[表示中の艦娘一覧をCSVに出力]`アイテムを選択する
+    * *三段式甲板* の場合
+        * 資材ログは、 `fuel.0.4.dat`・`bullet.0.4.dat`・`steel.0.4.dat`・`bauxite.0.4.dat`・`burner.0.4.dat`・`bucket.0.4.dat`・`devMaterial.0.4.dat`として、自動で出力されています。
+2. `visualizer.wsf`ファイルをダブル クリックします。
+3. `chart` ディレクトリー（フォルダー）に出力されたグラフ ファイルを開いて、グラフを閲覧します。
+
+註: CLI（コマンド ライン インターフェース）でも操作できます。
 
 
 アンインストール
