@@ -59,7 +59,7 @@ directives: [
 
 **省略可能** という記載のない設定項目は、全て必須指定です。
 
-* <span id="directives">`directives`</span>: システムに対する命令群の設定です。この設定は[ジョブの引数](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line-(ja)#xxx)によって上書きされます。
+* <span id="directives">`directives`</span>: システムに対する命令群の設定です。この設定は[ジョブの引数](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja)#%E5%91%BD%E4%BB%A4)によって上書きされます。
     * <span id="directives.*.ignore">`directives.*.ignore`: **省略可能**</span>
         * この命令の処理を飛ばすかどうかを指定します。多くの命令を予め設定ファイルに記載しておいて、必要な命令のみを有効にするための設定です。コメント アウトの代わりに使用できます。
         * 型: `boolean`
@@ -84,7 +84,7 @@ directives: [
             * `"Candlestick"`でローソク足グラフ
             * `"Scatter"`で散布図
             * `"Histogram"`でヒストグラム
-        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は<del>[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja)#xxx)</del>[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
+        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E5%AF%BE%E5%BF%9C%E8%A1%A8)や[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
     * `directives.*.option`
         * グラフの詳細を指定します。
         * 型: `string`または`Array.<string>`（文字列を要素として持つ配列）
