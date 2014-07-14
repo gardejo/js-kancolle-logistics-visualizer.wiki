@@ -117,7 +117,7 @@ To install this system,
     * Since it was built beforehand, the process is almost always not necessary.
     * If you do not understand it, skip the process for a while.
 2. Decompress [the distribution (compressed file)](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.0.0-alpha.zip) into suitable location.
-3. Configure right the `configuration.json`, the configuration file. Please **refer to the [Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration) page** for more details .
+3. Configure right the `configuration.json`, the configuration file. Please **refer to the [Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations) page** for more details .
     * Configure a location of log files which input to, kinds and details of a chart which output to, etc.
 
 ...
