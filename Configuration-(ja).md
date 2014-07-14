@@ -3,7 +3,7 @@
 
 * 設定ファイルは[JSON (JavaScript Object Notation)](https://ja.wikipedia.org/wiki/JavaScript_Object_Notation)という書式で、テキスト ファイルとして保存します。
 * 初期設定では、本体（Windowsスクリプト ファイル`visualizer.wsf`）と同じディレクトリー（フォルダー）に`configuration.json`という名前のファイルを読み込みます。
-    * [コマンド ライン オプション](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Line-(ja))`/configuration`で、別のファイルを読み込むこともできます。
+    * [コマンド ライン オプション](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja)#configuration)`/configuration`で、別のファイルを読み込むこともできます。
     * 本体（Windowsスクリプト ファイル`visualizer.wsf`）を書き換えることで、別のファイルを読み込むこともできます。
         * ジョブID`visualize`のリソース`configuration`で、ファイルのパスを指定します。カレント ディレクトリーからの相対パス、または絶対パスで指定します。
 * 設定ファイルの文字コードはUTF-8です。BOM (Byte Order Mark)は付与してもしなくても構いません。
