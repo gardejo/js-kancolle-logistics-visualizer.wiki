@@ -43,7 +43,7 @@ WSHの引数についての一般的な解説は、以下のウェブ ページ�
 
 このシステムに対する命令を指定します。
 
-命令を指定しない場合、[設定ファイル](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))に記載している[`directives`](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja)#directives)を命令として使います。
+命令を指定しない場合、[設定ファイル](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))に記載している[`directives`](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja)#directives)を命令として使います。
 
 命令の詳細は、`agent`（エージェント（専用ブラウザーやプロキシー））・`relation`（データの種類）・`chart`（グラフの種類）・`option`（オプション）を、`.`（半角ドット）区切りで記述します。
 
@@ -114,7 +114,7 @@ WSHの引数についての一般的な解説は、以下のウェブ ページ�
 
 現在の所、ここで紹介したもの以外は、引数はありません。
 
-命令や設定ファイルのパス以外の設定は、[設定ファイル](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))で指定する必要があります。例えば、「基本資材は全期間表示したいが、消耗品は過去1週間分だけ表示したい」場合は、複数の設定ファイルを切り替えて実行することで実現できます。
+命令や設定ファイルのパス以外の設定は、[設定ファイル](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))で指定する必要があります。例えば、「基本資材は全期間表示したいが、消耗品は過去1週間分だけ表示したい」場合は、複数の設定ファイルを切り替えて実行することで実現できます。
 
 
 便利な記法

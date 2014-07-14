@@ -169,7 +169,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * ほとんどの場合は予め存在されていますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
 2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.0.0-alpha.zip)を適当な場所へ展開（解凍）します。
-3. **[説明書](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
+3. **[説明書](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
     * 入力するログ ファイルの位置や、出力するグラフの種類・詳細などを設定します。
 
 おすすめの配置を以下に示します。配布物に含まれる設定ファイルの見本でも、これを想定しています。

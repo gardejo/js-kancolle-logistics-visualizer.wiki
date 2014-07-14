@@ -69,7 +69,7 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 #### グラフを色々いじりたいです。
 
-よくある調整点は[設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))で微調整できます。
+よくある調整点は[設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))で微調整できます。
 
 * グラフの縦軸（資材の数量や、艦娘の練度など）や横軸（日時や、艦娘の並び順など）の上限と下限
 * 補助線の数
@@ -160,7 +160,7 @@ Google Visualization APIの[解説書](https://developers.google.com/chart/inter
 
 #### `Syntax error`と警告されます。
 
-[設定ファイルの文法](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configuration-(ja))が間違っています。
+[設定ファイルの文法](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))が間違っています。
 
 誤りの箇所を特定し、それを直してください。
 
