@@ -74,7 +74,7 @@ directives: [
             * `"KCRDB"`で *KCRDB*
             * `"SandanshikiKanpan"`で *三段式甲板*
     * `directives.*.relation`
-        * グラフ化する情報の種類を指定します。
+        * グラフ化する情報（データ）の種類を指定します。
         * 型: `string`
             * `"Materials"`で資材
             * `"Ships"`で艦娘
@@ -85,11 +85,11 @@ directives: [
             * `"Candlestick"`でローソク足グラフ
             * `"Scatter"`で散布図
             * `"Histogram"`でヒストグラム
-        * 情報の種類とグラフの種類には、特定の組み合わせ方があります。詳細は[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E5%AF%BE%E5%BF%9C%E8%A1%A8)や[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
+        * 情報（データ）の種類とグラフの種類には、特定の組み合わせ方があります。詳しくは[対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E5%AF%BE%E5%BF%9C%E8%A1%A8)や[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
     * `directives.*.option`
         * グラフの詳細を指定します。
         * 型: `string`または`Array.<string>`（文字列を要素として持つ配列）
-            * 詳細は<del>[グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Chart-(ja))</del>[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
+            * 詳しくは[グラフの詳細設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A8%AD%E5%AE%9A)や[Wikiホームのギャラリー](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))を確認してください。
 * `notice`
     * ジョブ（一連の処理）の実行完了時に通知するかどうかを指定します。
         * 通知内容は、[`directives`](#directives) のJSON表現です。
@@ -105,21 +105,21 @@ directives: [
             * `agent.KCRDB.path.Materials`
                 * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物では`"../KCRDB/KCRDB-materialhistory.log"`としています。
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-materialhistory.log"`としています。
             * `agent.KCRDB.path.Ships`
                 * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物では`"../KCRDB/KCRDB-ships.csv"`としています。
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-ships.csv"`としています。
     * `agent.Logbook`: *航海日誌* の設定です。 *航海日誌* を使わない場合は **省略可能** です。
         * `agent.Logbook.path`: パスの設定です。
             * `agent.Logbook.path.Materials`
                 * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物では`"../logbook/資材ログ.csv"`としています。
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbook/資材ログ.csv"`としています。
             * `agent.Logbook.path.Ships`
                 * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物では`"../logbook/所有艦娘一覧.csv"`としています。
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbook/所有艦娘一覧.csv"`としています。
 * `relation`: データの設定です。
     * `relation.values`: **省略可能**
         * グラフに描画する数値について、ある時点のある資材について複数の値がログ ファイルに記述されている場合（ *KCRDB* の資材履歴など）に、どの値を使うかを指定します。
@@ -155,12 +155,12 @@ directives: [
             * 雛形ファイルが格納されているディレクトリー（フォルダー）を指定します。
             * 型: `string`
                 * [パス](#%E3%83%91%E3%82%B9)を指定します。
-                * 配布物では`"template"`としています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"template"`としています。
         * `chart.path.chart`
             * グラフ ファイルを出力するディレクトリー（フォルダー）を指定します。
             * 型: `string`
                 * [パス](#%E3%83%91%E3%82%B9)を指定します。
-                * 配布物では`"chart"`としています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"chart"`としています。
     * `chart.redraw`: **省略可能**
         * グラフ ファイルを開いているブラウザーのウィンドウ サイズが変化した時に、グラフを再描画するかどうかを指定します。
         * 型: `boolean`
@@ -181,7 +181,7 @@ directives: [
                 * `true`で2軸にします（高速修復材を表示します）。
                 * `false`で2軸にしません（高速修復材を表示しません）。
             * `null`を指定した場合には、`false`を指定したものとして取り扱われます。
-            * 2軸目の各種の設定は`chart.Consumables.*`の設定に必ずしも準拠しません。これは横線を自然回復資材（燃料・弾薬・鋼材・ボーキサイト）に合わせるための措置です（そうでないと、横線が入り乱れて見難くなってしまいます）。
+            * 2軸目の各種の設定は`chart.Consumables.*`の設定に必ずしも準拠しません。これは横線を基本資材（燃料・弾薬・鋼材・ボーキサイト）に合わせるための措置です（そうでないと、横線が入り乱れて見難くなってしまいます）。
         * `chart.Resources.vertical`: 縦軸（資材の数量）の設定です。
             * `chart.Resources.vertical.level`: **省略可能**
                 * 資材の自然回復上限値を、艦隊司令部レヴェルとして設定します。
@@ -196,6 +196,8 @@ directives: [
                     * 例: `5000`, `1000`など。
                 * `null`を指定した場合、`chart.Resources.vertical.minimum`（最小値）と`chart.Resources.vertical.maximum`（最大値）の間を`chart.Resources.vertical.gridlines`で指定した本数で刻みます。
                     * グラフを定期的に閲覧する習慣がある場合は、できるだけ数値を指定することをお薦めします。
+                    * 切りのいい数値を指定すると、グラフが見やすくなって便利です。
+                    * 資材を6桁（10万や30万など）溜めた履歴をグラフ化すると、見本の設定値`5000`では刻み値が細かすぎるかもしれません。その場合は、`10000`や`50000`などの大きめの値とすることも健闘してください。
             * `chart.Resources.vertical.maximum`: **省略可能**
                 * 縦軸（資材の数量）について、描画範囲の上限を指定します。
                 * 型: `number`
@@ -222,7 +224,7 @@ directives: [
                 * 型: `number`
                     * 5分割したい場合は、`4`を指定します。
                 * `0`または`null`を指定すると、横補助線を描画しません。
-                * 配布物では`4`としています。[`chart.Resources.vertical.step`](#chart.Resources.vertical.step)の`5000`と組み合わせることで、`5000`毎に横線を、`1000`毎に横補助線を、それぞれ引いています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`4`としています。[`chart.Resources.vertical.step`](#chart.Resources.vertical.step)の`5000`と組み合わせることで、`5000`毎に横線を、`1000`毎に横補助線を、それぞれ引いています。
     * `chart.Consumables`: 消耗品履歴グラフの設定です。
         * `chart.Consumables.vertical`: 縦軸（資材の数量）の設定です。
             * <span id="chart.Consumables.vertical.step">`chart.Consumables.vertical.step`</span>: **省略可能**
@@ -256,7 +258,7 @@ directives: [
                 * 型: `number`
                     * 5分割したい場合は、`4`を指定します。
                 * `0`または`null`を指定すると、横補助線を描画しません。
-                * 配布物では`4`としています。[`chart.Consumables.vertical.step`](#chart.Consumables.vertical.step)の`100`と組み合わせることで、`100`毎に横線を、`20`毎に横補助線を、それぞれ引いています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`4`としています。[`chart.Consumables.vertical.step`](#chart.Consumables.vertical.step)の`100`と組み合わせることで、`100`毎に横線を、`20`毎に横補助線を、それぞれ引いています。
     * `chart.Ships`: 艦娘一覧の散布図の設定です。現在のところ、柱状グラフ（ヒストグラム）の設定はありません。
         * `chart.Ships.abbreviate`: **省略可能**
             * 艦種を略号で表示するか、そのまま表示するかを指定します。
@@ -293,7 +295,7 @@ directives: [
                 * 型: `number`
                     * 2分割したい場合は、`1`を指定します。
                 * `0`または`null`を指定すると、縦補助線を描画しません。
-                * 配布物では`1`としています。[`chart.Ships.horizontal.step`](#chart.Ships.horizontal.step)の`10`と組み合わせることで、`10`毎に縦線を、`5`毎に縦補助線を、それぞれ引いています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`1`としています。[`chart.Ships.horizontal.step`](#chart.Ships.horizontal.step)の`10`と組み合わせることで、`10`毎に縦線を、`5`毎に縦補助線を、それぞれ引いています。
         * `chart.Ships.vertical`: 縦軸（練度（レヴェル）または経験値）の設定です。
             * `chart.Ships.vertical.level`: **省略可能**
                 * 縦軸の基線を、練度（レヴェル）で指定します。
@@ -334,7 +336,7 @@ directives: [
                         * 例えば`chart.Ships.vertical.step`が`10`・`chart.Ships.vertical.minorGridlines`が`1`の場合、`chart.Ships.vertical.step`に`5`を指定したものとして取り扱われます。
                         * 細分後の`chart.Ships.vertical.step`の小数点以下は切り捨てられます。
                     * これにより、`Levels`の場合と同様の格子線を実現しています。
-                * 配布物では`1`としています。[`chart.Ships.vertical.step`](chart.Ships.vertical.step)の`10`と組み合わせることで、オプションが`Levels`であれば10レヴェル毎に横線・5レヴェル毎に横補助線を、オプションが`Experiences`であれば5レヴェル毎に横線を、それぞれ引いています。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`1`としています。[`chart.Ships.vertical.step`](chart.Ships.vertical.step)の`10`と組み合わせることで、オプションが`Levels`であれば10レヴェル毎に横線・5レヴェル毎に横補助線を、オプションが`Experiences`であれば5レヴェル毎に横線を、それぞれ引いています。
 * `locale`
     * グラフの（凡例などの）言語を指定します。
     * 型: `string`
@@ -378,6 +380,8 @@ directives: [
             * 艦種略号のラベルを指定します。
             * 型: `string`
 
+TODO: グラフの画像を使って、設定項目が効く箇所を図示する予定です。
+
 
 文法の注意点
 ------------
@@ -386,7 +390,7 @@ JSONは、[初期化ファイル（INIファイル）](http://ja.wikipedia.org/w
 
 JSONには、直感的でない記述や、間違えやすい記述など、いくつかの注意点があります。また、このシステムは[CoC: Convention over Configuration（設定より規約）](http://ja.wikipedia.org/wiki/%E8%A8%AD%E5%AE%9A%E3%82%88%E3%82%8A%E8%A6%8F%E7%B4%84)の方針を採用しているため、記述に一定の決まり事が存在します。
 
-配布物に同梱している設定ファイルを参考にしたり、以下の仕様を確認したりすれば、基本的には問題は起きえません。設定ファイル関連でエラーが出たり、システムを意図したとおりに動かせなかったりした場合には、今一度、以下の内容をご確認ください。
+配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)を参考にしたり、上記の仕様を確認したりすれば、基本的には問題は起きえません。設定ファイル関連でエラーが出たり、システムを意図したとおりに動かせなかったりした場合には、今一度、以下の内容をご確認ください。
 
 * 注釈（コメント）の記載や、記述の無効化（コメント アウト）はできません。
     * JavaScriptと異なり、`/* ... */`や`// ...`のようなコメントを含めることができません。
@@ -446,18 +450,7 @@ JSONには、直感的でない記述や、間違えやすい記述など、い�
 * `../d/e.txt`
     * 基点の親ディレクトリー（フォルダー）以下、`d`ディレクトリー（フォルダー）にある`e.txt`を指定しています。
 
-### 注意点
-
-* 本体（Windowsスクリプト ファイル`visualizer.wsf`）をダブルクリックするなどしてGUIで実行する場合、相対パスの基点は本体のあるディレクトリー（フォルダー）となります。
-* 本体（Windowsスクリプト ファイル`visualizer.wsf`）をCLIで実行する場合、相対パスの基点はカレント ディレクトリーとなります。
-* 出力先のディレクトリー（フォルダー）は、事前に作成しておいてください。
-* 必要に応じて、適切な権限を付与しておいてください。
-    * 設定ファイル・ログ ファイル・雛形ファイルは読み取り権限、グラフ ファイルは書き込み権限が必要です。
-    * 通常は特段意識せずとも適切な権限がありますので心配ありません。
-    * NAS・外付けHDD・ファイル サーヴァーなどにあるファイルを取り扱う場合などに、意識しておいてください。
-    * タスク スケジューラにタスクを登録する場合には、特に注意が必要です。実行ユーザーを自分や`Administrator`にするか、或いは実行ユーザーについて関係するファイルに対して適切な権限を付与してください。
-
-### パスの区切り文字の補足
+#### パスの区切り文字の補足
 
 パスの区切り文字を`/`（半角スラッシュ）ではなく`\`（半角バック スラッシュ（フォントによっては半角エン サイン））とすることも可能ですが、その場合は`\\`のように **必ず二重に記述する** 必要があります。
 
@@ -469,6 +462,17 @@ agato
 ```
 
 のように解釈されてしまいます。必ず`"C:\\ijn\\bb\\nagato"`と指定してください。
+
+### 注意点
+
+* 本体（Windowsスクリプト ファイル`visualizer.wsf`）をダブルクリックするなどしてGUIで実行する場合、相対パスの基点は本体のあるディレクトリー（フォルダー）となります。
+* 本体（Windowsスクリプト ファイル`visualizer.wsf`）をCLIで実行する場合、相対パスの基点はカレント ディレクトリーとなります。
+* 出力先のディレクトリー（フォルダー）は、事前に作成しておいてください。
+* 必要に応じて、適切な権限を付与しておいてください。
+    * 設定ファイル・ログ ファイル・雛形ファイルは読み取り権限、グラフ ファイルは書き込み権限が必要です。
+    * 通常は特段意識せずとも適切な権限がありますので心配ありません。
+    * NAS・外付けHDD・ファイル サーヴァーなどにあるファイルを取り扱う場合などに、意識しておいてください。
+    * タスク スケジューラにタスクを登録する場合には、特に注意が必要です。実行ユーザーを自分や`Administrator`にするか、或いは実行ユーザーについて関係するファイルに対して適切な権限を付与してください。
 
 ### エージェントのログ出力先の補足
 
