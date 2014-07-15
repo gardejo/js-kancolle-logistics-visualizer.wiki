@@ -1,9 +1,6 @@
 グラフ
 ======
 
-ごめんなさい、このページは書きかけです。
-
-
 データとグラフの対応表
 ----------------------
 
@@ -44,7 +41,169 @@
 グラフの詳細設定
 ----------------
 
-...
+### 資材
+
+資材をグラフ化したい場合、`"relation" : "Materials"`と指定します。
+
+#### 折れ線グラフ
+
+折れ線グラフで表現したい場合、`"chart" : "Line"`と指定します。
+
+##### 基本資材
+
+基本資材（燃料・弾薬・鋼材・ボーキサイト）をグラフ化したい場合、`"option" : "Resources"`と指定します。
+
+Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは、命令の`option`ではなく、設定の`chart.Resources.withRepair`で指定します。つまり、高速修復材の有無別にグラフを描き分ける場合は、命令群と設定ファイルを分ける必要があります。この仕様は将来的に変わる場合があります。
+
+##### 例: 基本資材（燃料・弾薬・鋼材・ボーキサイト）と高速修復材の折れ線グラフ
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+* 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+
+![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
+
+##### 消耗品
+
+消耗品（高速修復材（バケツ）・高速建造材（バーナー）・開発資材）をグラフ化したい場合、`"option" : "Consumables"`と指定します。
+
+##### 例: 消耗品（高速修復材・高速建造材・開発資材）の折れ線グラフ
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+
+![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Consumables.png)
+
+#### ローソク足グラフ
+
+ローソク足グラフで表現したい場合、`"chart" : "Candlestick"`と指定します。
+
+##### 資材
+
+ローソク足グラフでは、グラフ化する資材を一つだけ`option`配列の最初の（0番目の）要素で指定します。
+
+* 基本資材
+    * 燃料: `"Fuel"`
+    * 弾薬: `"Ammunition"`
+    * 鋼材: `"Steel"`
+    * ボーキサイト: `"Bauxite"`
+* 消耗品
+    * 高速修復材（バケツ）: `"Repair"`
+    * 高速建造材（バーナー）: `"Construction"`
+    * 開発資材: `"Development"`
+
+##### 頻度
+
+ローソク足の頻度（年足・月足・週足・日足）を`option`配列の最後の（1番目の）要素で指定します。
+
+* 年足: `"Yearly"`
+* 月足: `"Monthly"`
+* 週足: `"Weekly"`
+* 日足: `"Daily"`
+
+##### 例: 開発資材のローソク足グラフ（週足）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+
+![Candlestick chart of weekly fluctuations of development material](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Development,Weekly.png)
+
+##### 例: 燃料のローソク足グラフ（日足）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+
+![Candlestick chart of daily fluctuations of fuel](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Fuel,Daily.png)
+
+
+### 艦娘
+
+艦娘をグラフ化したい場合、`"relation" : "Ships"`と指定します。
+
+#### 柱状グラフ（ヒストグラム）
+
+柱状グラフ（ヒストグラム）で表現したい場合、`"chart" : "Histogram"`と指定します。
+
+##### 縦軸
+
+縦軸（隻数）のオプションはありません。
+
+##### 横軸
+
+横軸として用いる値を`option`で指定します。
+
+* 練度（レヴェル）: `"Levels"`
+* 経験値：`"Experiences"`
+
+##### 例: 艦娘の練度（レヴェル）の柱状グラフ（ヒストグラム）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+
+![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Histogram.Levels.png)
+
+#### 散布図
+
+散布図で表現したい場合、`"chart" : "Scatter"`と指定します。
+
+##### 縦軸
+
+縦軸として用いる値を一つだけ`option`配列の最初の（0番目の）要素で指定します。
+
+* 練度（レヴェル）: `"Levels"`
+* 経験値：`"Experiences"`
+
+……余談ですが、経験値で描画した場合には指数関数的に増加する必要経験値量が可視化できて、愕然とします。レヴェル100までの折り返し点がレヴェル88だったり、レヴェル130超の経験値が青天井だったり。
+
+##### 横軸
+
+縦軸として用いる値を一つだけ`option`配列の最後の（1番目の）要素で指定します。
+
+* 経験値の降順：`"Experiences"`
+* 着任（入手）の昇順：`"Arrival"`
+
+##### 例: 艦娘の練度（レヴェル）の散布図（着任の昇順表示）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
+
+![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Arrival.png)
+
+##### 例: 艦娘の練度（レヴェル）の散布図（経験値の降順表示）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
+
+![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Experiences.png)
+
+##### 例: 艦娘の経験値の散布図（着任の昇順表示）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+
+![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Arrival.png)
+
+##### 例: 艦娘の経験値の散布図（経験値の降順表示）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
+
+![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Experiences.png)
+
+
+グラフの便利な使い方
+--------------------
+
+TODO
+
+* 凡例にマウス オーヴァーしてして線や点を淡く強調表示
+* 凡例をクリック（複数可）して線や点を強調表示で固定
+* 点や線にマウス オーヴァーしてして点の詳細（日時・貯蓄量・艦種・鑑娘名・練度・経験値など）を表示
+* 点や線をクリック（複数可）して点の詳細表示を固定
+* ……
 
 
 グラフ ファイルの雛形
