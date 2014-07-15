@@ -119,6 +119,7 @@ To install this system,
 2. Decompress [the distribution (compressed file)](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.0.0-alpha.zip) into suitable location.
 3. Configure right the `configuration.json`, the configuration file. Please **refer to the [Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations) page** for more details .
     * Configure a location of log files which input to, kinds and details of a chart which output to, etc.
+    * *[@kcInputAux](https://twitter.com/kcInputAux)* wrote *[KCLV Config Generator](http://kancolle.s601.xrea.com/kclv/)*, a handy tool that lets us edit and output a configuration with Web browsers. Please use it!
 
 ...
 

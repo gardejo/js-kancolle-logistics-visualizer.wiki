@@ -1,6 +1,7 @@
 設定
 ====
 
+* 設定内容をWebブラウザーで編集・出力できる便利なツール *[KCLV Config Generator](http://kancolle.s601.xrea.com/kclv/)* を、 *[@kcInputAux](https://twitter.com/kcInputAux)* さんにお作りいただきました。こちらも是非ご活用ください！
 * 設定ファイルは[JSON (JavaScript Object Notation)](https://ja.wikipedia.org/wiki/JavaScript_Object_Notation)という書式で、テキスト ファイルとして保存します。
 * 初期設定では、本体（Windowsスクリプト ファイル`visualizer.wsf`）と同じディレクトリー（フォルダー）に`configuration.json`という名前のファイルを読み込みます。
     * [コマンド ライン オプション](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja)#configuration)`/configuration`で、別のファイルを読み込むこともできます。
