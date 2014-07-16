@@ -46,7 +46,7 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 現在のところは、仕様とさせてください。Google Visualization APIの仕様に準拠したためです。
 
-描画前に当該データを取り除けば、プロットされることも必然的になくなります。これは今後対応する可能性があります。
+描画前に当該データを取り除けば、プロットされることも必然的になくなります。ヴァージョン`0.1.0-alpha`以降では、設定の`chart.Ships.mothballLevel`を指定してください。
 
 
 ### 全般
