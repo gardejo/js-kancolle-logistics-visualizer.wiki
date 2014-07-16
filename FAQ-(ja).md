@@ -242,7 +242,7 @@ Google Visualization APIの[解説書](https://developers.google.com/chart/inter
 
 #### バージョン アップ情報はどのように提供されますか？
 
-このシステムのバージョン アップ情報は[RSS](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases.atom)で配信されます。また、著者が *[Twitter](https://twitter.com/gardejo)* で呟くこともあります。
+このシステムのバージョン アップ情報は[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)および[RSS](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases.atom)で配信されます。また、著者が *[Twitter](https://twitter.com/gardejo)* で呟くこともあります。
 
 
 ### バグや要望
