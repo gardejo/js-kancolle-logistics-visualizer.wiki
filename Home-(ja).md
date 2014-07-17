@@ -141,6 +141,9 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * ほとんどの場合は予め存在されていますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
 2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.0.0-alpha.zip)を適当な場所へ展開（解凍）します。
+    * ヴァージョン アップの際は、[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)で特別な言及がなければ、ファイルを全て上書きコピーしてください。
+        * 設定ファイル`configuration.json`や雛形ディレクトリー（フォルダー）`template`を **カスタマイズしている場合** には、それらは **上書きしない** でください。
+        * 設定ファイルの仕様に変更がある（カスタマイズしている設定ファイルを書き換える必要がある）場合は、その旨をリリース ノートで言及します。
 3. **[説明書](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))を参考にして** 、設定ファイル `configuration.json` を適切に設定します。
     * 入力するログ ファイルの位置や、出力するグラフの種類・詳細などを設定します。
     * 設定内容をWebブラウザーで編集・出力できる便利なツール *[KCLV Config Generator](http://kancolle.s601.xrea.com/kclv/)* を、 *[@kcInputAux](https://twitter.com/kcInputAux)* さんにお作りいただきました。こちらも是非ご活用ください！
