@@ -41,6 +41,8 @@
 グラフの詳細設定
 ----------------
 
+ここでは、グラフを描画する命令（[設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))の`directives`・[コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja))の[無名引数](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja)#%E5%91%BD%E4%BB%A4)）の詳細を解説します。
+
 ### 資材
 
 資材をグラフ化したい場合、`"relation" : "Materials"`と指定します。
