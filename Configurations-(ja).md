@@ -88,8 +88,14 @@ directives: [
         * 情報（データ）の種類とグラフの種類には、特定の組み合わせ方があります。詳しくは[データとグラフの対応表](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E5%AF%BE%E5%BF%9C%E8%A1%A8)を確認してください。
     * `directives.*.option`
         * グラフの詳細を指定します。
+            * 折れ線グラフで描画する資材の種類
+            * ローソク足グラフで描画する資材の種類
+            * ローソク足の期間の単位（年足・月足・週足・日足）
+            * 艦娘の強さの指標（練度（レヴェル・経験値））
+            * 艦娘の並び順（経験値順・着任（入手）順）
+            * ……などなど
         * 型: `string`または`Array.<string>`（文字列を要素として持つ配列）
-            * 詳しくは[グラフの詳細設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A8%AD%E5%AE%9A)を確認してください。
+            * **詳しくは[グラフの詳細設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja)#%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A8%AD%E5%AE%9A)を確認してください。**
 * `notice`
     * ジョブ（一連の処理）の実行完了時に通知するかどうかを指定します。
         * 通知内容は、[`directives`](#directives) のJSON表現です。
