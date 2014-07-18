@@ -71,6 +71,15 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 
 #### 艦娘グラフ
 
+##### 艦娘の陣容の風船図（艦種毎の育成状況）
+
+![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Bubble.png)
+
+* 縦軸: 艦種の平均練度（レヴェル）を示します（予備艦を除いて算出しています）。
+* 横軸: 艦種の総隻数を示します（予備艦を除いて算出しています）。
+* 大きさ: 艦種の戦力化された（閾値の練度（レヴェル）以上の）艦娘の隻数を示します。
+* 色: 錬成（戦力化）の達成率を示します（戦力化隻数を総隻数で割った商）。
+
 ##### 艦娘の練度（レヴェル）の柱状グラフ（ヒストグラム）
 
 ![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Histogram.Levels.png)

@@ -125,6 +125,18 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 艦娘をグラフ化したい場合、`"relation" : "Ships"`と指定します。
 
+#### 風船図（バブル チャート）
+
+風船図（バブル チャート）で表現したい場合、`"chart" : "Bubble"`と指定します。
+このグラフには、現在のところ、`option`はありません（`"option" : "null"`と指定します）。
+
+##### 例: 艦娘の陣容の風船図（艦種毎の育成状況）
+
+* *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
+
+![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Bubble.png)
+
 #### 柱状グラフ（ヒストグラム）
 
 柱状グラフ（ヒストグラム）で表現したい場合、`"chart" : "Histogram"`と指定します。

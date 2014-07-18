@@ -310,7 +310,7 @@ directives: [
                 * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`1`としています。[`chart.Ships.horizontal.step`](#chart.Ships.horizontal.step)の`10`と組み合わせることで、`10`毎に縦線を、`5`毎に縦補助線を、それぞれ引いています。
         * `chart.Ships.vertical`: 縦軸（練度（レヴェル）または経験値）の設定です。
             * `chart.Ships.vertical.level`: **省略可能**
-                * 縦軸の基線を、練度（レヴェル）で指定します。
+                * 縦軸の基線を、練度（レヴェル）で指定します。この値は、艦娘の育成状況を示す風船図で、戦力化された艦娘の閾値（戦力化された艦娘の数を、風船の大きさとして表現します）としても使います。
                 * 型: `number`
                 * 省略した場合や、`null`を指定した場合には、`0`を指定したものとして取り扱われます。
                 * 基線に達していない艦娘でも、[`minimum`](chart.Ships.vertical.minimum)で指定したグラフの最小値を上回れば、グラフに描画されます。

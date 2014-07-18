@@ -64,6 +64,13 @@ Feature
 
 #### Ships (Combined Fleet Girls) Chart
 
+##### Bubble Chart of Bench Strength (Condition of ships training by ship classification)
+
+* *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
+* *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
+
+![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Bubble.png)
+
 ##### Histogram of Levels of Ships
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
