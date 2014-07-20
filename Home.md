@@ -123,7 +123,7 @@ To install this system,
 1. If your Windows environment has no *WSH (Windows Script Host)* component, download it via [website of Microsoft](http://www.microsoft.com/en-us/search/DownloadResults.aspx?q=Windows%20Script%20%20Host) and install it.
     * Since it was built beforehand, the process is almost always not necessary.
     * If you do not understand it, skip the process for a while.
-2. Decompress [the distribution (compressed file)](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.1-alpha.zip) into suitable location.
+2. Decompress [the distribution (compressed file)](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.2-alpha.zip) into suitable location.
     * When version upgrade, in the case that the author makes no particular reference in [a release note](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases), overwrite copy the whole file.
         * **Do not overwrite** a configuration file `configuration.json` and a template directory (folder) `template`, **if you customize them**.
         * In case of any changes in a specification for a configuration (and you must rewrite it), the author will mention it on a release note.

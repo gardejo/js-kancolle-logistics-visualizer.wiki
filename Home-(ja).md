@@ -149,7 +149,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 1. お使いのWindows環境に *WSH（Windows Script Host）* コンポーネントが存在しなければ、[Microsoftのウェブサイト](http://www.microsoft.com/ja-jp/search/DownloadResults.aspx?q=Windows%20Script%20Host)からダウンロードしてインストールしてください。
     * ほとんどの場合は予め存在されていますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
-2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.1-alpha.zip)を適当な場所へ展開（解凍）します。
+2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.2-alpha.zip)を適当な場所へ展開（解凍）します。
     * ヴァージョン アップの際は、[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)で特別な言及がなければ、ファイルを全て上書きコピーしてください。
         * 設定ファイル`configuration.json`や雛形ディレクトリー（フォルダー）`template`を **カスタマイズしている場合** には、それらは **上書きしない** でください。
         * 設定ファイルの仕様に変更がある（カスタマイズしている設定ファイルを書き換える必要がある）場合は、その旨をリリース ノートで言及します。
