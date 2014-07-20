@@ -126,6 +126,13 @@ directives: [
                 * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
                     * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbook/所有艦娘一覧.csv"`としています。
+    * `agent.SandanshikiKanpan`: *三段式甲板* の設定です。 *三段式甲板* を使わない場合は **省略可能** です。
+        * `agent.SandanshikiKanpan.path`: パスの設定です。
+            * `agent.SandanshikiKanpan.path.*`
+                * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
+                    * `"Fuel"`（燃料）・`"Ammunition"`（弾薬）・`"Steel"`（鋼材）・`"Bauxite"`（ボーキサイト）・`"Repair"`（高速修復材）・`"Construction"`（高速建造材）・`"Development"`（開発資材）のそれぞれについて指定します。
+                * 型: `string`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"%LocalAppData%/SandanshikiKanpan.*.0.4.dat"`としています。
 * `relation`: データの設定です。
     * `relation.values`: **省略可能**
         * グラフに描画する数値について、ある時点のある資材について複数の値がログ ファイルに記述されている場合（ *KCRDB* の資材履歴など）に、どの値を使うかを指定します。
