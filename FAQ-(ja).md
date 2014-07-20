@@ -94,6 +94,8 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 }
 ```
 
+この指定は、グラフを画像として描画する際にも適用されます（ウィンドウ サイズがこの大きさよりも小さい場合には、多少の誤差が出る場合があります）。
+
 
 #### グラフを色々なことに使ってもいいですか？
 
@@ -113,7 +115,9 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 PNGファイルとしてグラフを描画することができます。
 
-Google Visualization APIの[解説書](https://developers.google.com/chart/interactive/docs/printing)などを参考にして、[雛形](https://github.com/gardejo/js-kancolle-logistics-visualizer/tree/master/template)を適宜編集してください。
+グラフの左肩にある「&#x1f4c8; PNG」というリンク先が、画像のアドレス（URI）です。右クリックしてファイルに保存するなどしてください。
+
+その他の方法で画像化したい場合などは、Google Visualization APIの[解説書](https://developers.google.com/chart/interactive/docs/printing)などを参考にして、[雛形](https://github.com/gardejo/js-kancolle-logistics-visualizer/tree/master/template)を適宜編集してください。
 
 
 エラー
