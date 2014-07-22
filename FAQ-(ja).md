@@ -171,6 +171,26 @@ PNGファイルとしてグラフを描画することができます。
 余談: ライブラリー ファイルを（Windowsスクリプト ファイル`visualizer.wsf`）を介さずに実行すると、本来は何の処理も走らない（厳密には、`kclv`名前空間以下のオブジェクト群の初期化のみが走る）ため、エラーが起きえません。しかし、本システムはライブラリー ファイルをBOM（Byte Order Mark）付きUTF-8で記述しているため、ファイル冒頭のBOMを処理系が誤認して、上述のようなエラーが発生します。
 
 
+#### `参照された URL を取得できません`と警告されます。
+
+`[Windows Script Host]`というタイトルの、
+
+```
+スクリプト: C:\path\to\KanColle\KCLV\visualizer.wsf
+行: 1
+文字: 1
+エラー: 参照された URL を取得できません。 : http://cdnjs.cloudflare.com/ajax/libs/json2/20130526/json2.min.js
+コード: 80040065
+ソース: Windows Script Host
+```
+
+というダイアログ ボックスですね。
+
+これは、外部ライブラリー ファイルのダウンロードに失敗したことによる警告です。
+
+インターネット接続環境がある状態で実行してください。
+
+
 #### `Syntax error`と警告されます。
 
 [設定ファイルの文法](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))が間違っています。
