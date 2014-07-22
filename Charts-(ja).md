@@ -19,7 +19,7 @@
 | --------------:|:----:|:----:|:---- |
 | [Annotation（注釈付きグラフ）](https://developers.google.com/chart/interactive/docs/gallery/annotationchart) | × | × | 活用法は未定です。資材の折れ線グラフの豪華版などに使えるかもしれません。 |
 | [Bar（横棒グラフ）](https://developers.google.com/chart/interactive/docs/gallery/barchart) | × | × | 活用法は未定です。 |
-| [Bubble（風船図）](https://developers.google.com/chart/interactive/docs/gallery/bubblechart) | × | × | 活用法は未定です。艦娘の艦種別の何かに使えるかもしれません。横軸：艦数・縦軸・平均練度・風船の大きさ：実用練度以上の艦数……など。 |
+| [Bubble（風船図）](https://developers.google.com/chart/interactive/docs/gallery/bubblechart) | × | ○ | 艦娘の育成状況（練度）を、艦種別に可視化しています。 |
 | [Calendar（カレンダー）](https://developers.google.com/chart/interactive/docs/gallery/calendar) | × | × | 活用法は未定です。出撃や遠征のログから、艦隊活動頻度などを可視化できるかもしれません。 |
 | [Candlestick（ローソク足グラフ）](https://developers.google.com/chart/interactive/docs/gallery/candlestickchart) | ○ | × | 年足・月足・週足・日足で、資材の増減を可視化しています。 |
 | [Column（縦棒グラフ）](https://developers.google.com/chart/interactive/docs/gallery/columnchart) | × | × | 活用法は未定です。出撃・建造・開発の回数（資材増）と遠征の回数（資材減）を可視化し、資材の折れ線グラフと重ねることを検討しています。 |
