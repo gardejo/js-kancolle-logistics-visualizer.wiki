@@ -129,6 +129,8 @@ PNGファイルとしてグラフを描画することができます。
 
 グラフの左肩にある「&#x1f4c8; PNG」というリンク先が、画像のアドレス（URI）です。右クリックしてファイルに保存するなどしてください。
 
+申し訳ありませんが、HTML5の`canvas`要素に対応していないブラウザー、例えば **IEには対応していません** 。これはGoogle Chart APIの仕様によるものなので、回避不能です。FirefoxかChromeなどの他のブラウザーをお使いください。なお、IE12（[IE Developer Channel](http://devchannel.modern.ie/) on Windows 8.1, version DC1 (KB2957980)）でも対応していませんでした。対応していそうな予感はするのですが……。
+
 その他の方法で画像化したい場合などは、Google Visualization APIの[解説書](https://developers.google.com/chart/interactive/docs/printing)などを参考にして、[雛形](https://github.com/gardejo/js-kancolle-logistics-visualizer/tree/master/template)を適宜編集してください。
 
 
