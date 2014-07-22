@@ -85,6 +85,11 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 
 それ以外の内容を変更したい場合には、Google Visualization APIの[解説書](https://developers.google.com/chart/interactive/docs/customizing_charts)などを参考にして、[雛形](https://github.com/gardejo/js-kancolle-logistics-visualizer/tree/master/template)を適宜編集してください。
 
+* 点や線の色
+* 点の大きさや線の太さ
+* 凡例の配置
+* などなど
+
 雛形に対応するデータが必要な場合は、プログラム（スクリプト ライブラリー）の修正が必要な場合もあります。
 
 「よくある調整点」入りさせたい内容がありましたら、是非教えてください。
