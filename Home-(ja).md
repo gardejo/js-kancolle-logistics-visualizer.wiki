@@ -147,7 +147,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 このシステムのインストール方法は以下の通りです。
 
 1. お使いのWindows環境に *WSH（Windows Script Host）* コンポーネントが存在しなければ、[Microsoftのウェブサイト](http://www.microsoft.com/ja-jp/search/DownloadResults.aspx?q=Windows%20Script%20Host)からダウンロードしてインストールしてください。
-    * ほとんどの場合は予め存在されていますので、この手順は不要です。
+    * ほとんどの場合は予め存在していますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
 2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.2-alpha.zip)を適当な場所へ展開（解凍）します。
     * ヴァージョン アップの際は、[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)で特別な言及がなければ、ファイルを全て上書きコピーしてください。
