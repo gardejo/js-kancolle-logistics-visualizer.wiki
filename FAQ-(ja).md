@@ -105,6 +105,33 @@ Google Visualization APIのHistogram chartは、現在のところ、tooltipに�
 「よくある調整点」入りさせたい内容がありましたら、是非教えてください。
 
 
+#### 凡例の文字の大きさを変えたいです。
+
+例えば、グラフを小さなサイズで表示した場合に、凡例が見切れてしまうことがあります。▲印で切り替えて表示することができますが、文字の大きさを小さくして、凡例がグラフに収まるようにすることもできます。
+
+現在のところ、設定ファイルで指定する機能は実装していませんので、グラフの雛形ファイルを編集してください。
+
+グラフの表題は、`legend.textStyle.fontSize`に`number`で指定します。
+
+```javascript
+{ legend : { textStyle : { fontSize : 12 } } }
+```
+
+グラフのX軸（横軸）は、`hAxis.textStyle.fontSize`で指定します。
+
+```javascript
+{ hAxis : { textStyle : { fontSize : 12 } }  }
+```
+
+グラフのY軸（縦軸）は、`vAxis.textStyle.fontSize`で指定します。
+
+```javascript
+{ vAxis : { textStyle : { fontSize : 12 } }  }
+```
+
+文字の色や修飾（太字や斜体など）も、この`textStyle`で指定できます。詳細は各グラフの[APIドキュメント](https://developers.google.com/chart/)を参照してください。
+
+
 #### グラフの大きさ（サイズ）を固定したいです。
 
 [`template/chart.css`](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/template/chart.css)で指定できます。例えば、横640ピクセル・縦480ピクセルに固定する場合は、以下のように指定します。
