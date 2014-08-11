@@ -161,20 +161,28 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 
 ```
 C:\path\to\kancolle\
-   KCLV\
-       visualizer.wsf
-       configuration.json
-       ...
-   KCRDB\
-       KCRDB.exe
-       KCRDB-materialhistory.log
-       KCRDB-shiplist.csv
-       ...
-   logbook\
-       logbook.jar
-       資材ログ.csv
-       所有艦娘一覧.csv
-       ...
+    KCLV\
+        visualizer.wsf
+        configuration.json
+        chart\
+            ...
+        template\
+            ...
+        lib\
+            kclv.js
+            polyfill.js
+        LICENSE
+        README.html
+    KCRDB\
+        KCRDB.exe
+        KCRDB-materialhistory.log
+        KCRDB-shiplist.csv
+        ...
+    logbook\
+        logbook.jar
+        資材ログ.csv
+        所有艦娘一覧.csv
+        ...
 %LocalAppData%\
     SandanshikiKanpan\
         log\
