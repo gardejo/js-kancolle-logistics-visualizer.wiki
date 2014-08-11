@@ -131,7 +131,7 @@ CSV（カンマ区切りのテキスト ファイル）として保存します�
 
 日時の書式は、`YYYY/MM/DD HH:MM:SS`などとしてください（例えば、`2013/04/23 10:00:00`）。
 この書式は厳密な規定ではありません。例えば、頭の`0`を省略したり、秒を省略して`YYYY/M/D H:M`（`2013/4/23 10:0`）などとして表記することも可能です。
-具体的には、JavaScript/JScriptの[`Date`オブジェクトのコンストラクター](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date)が受　け入れられる文字列であれば、何でも構いません。
+具体的には、JavaScript/JScriptの[`Date`オブジェクトのコンストラクター](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date)が受け入れられる文字列であれば、何でも構いません。
 
 ##### 列の省略
 
