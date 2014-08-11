@@ -17,11 +17,11 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * [インストール](#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
     * [使い方](#%E4%BD%BF%E3%81%84%E6%96%B9)
     * [アンインストール](#%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
-* [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-(ja))
-* [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-(ja))
-* [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-(ja))
-* [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-(ja))
-* [FAQ（よくある質問と回答）](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/FAQ-(ja))
+* [設定](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-%28ja%29)
+* [データ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-%28ja%29)
+* [グラフ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-%28ja%29)
+* [コマンド ライン](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-%28ja%29)
+* [FAQ（よくある質問と回答）](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/FAQ-%28ja%29)
 
 
 特長

@@ -3,21 +3,25 @@ KanColle Logistics Visualizer
 
 This Wiki describe [*KanColle Logistics Visualizer*](https://github.com/gardejo/js-kancolle-logistics-visualizer) in detail.
 
-Note: [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja)) is available. （[日本語版](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja))があります）
+Note: [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-(ja)) is available. （[日本語版](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-%28ja%29)があります）
 
 
 Table of Contents
 -----------------
 
-* Home (This page)
+* Home (This page) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Home-%28ja%29))
     * [Feature](#feature)
     * [Contents of the Distribution](#contents-of-the-distribution)
+    * [Environment](#environment)
+    * [Dependencies](#dependencies)
     * [Installation](#installation)
     * [Usage](#usage)
     * [Uninstallation](#uninstallation)
-    * [Environment](#environment)
-    * [Dependencies](#dependencies)
-* ...
+* [Configurations](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Configurations-%28ja%29))
+* [Relations](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-%28ja%29))
+* [Charts](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Charts-%28ja%29))
+* [Command Lines](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-%28ja%29))
+* [FAQ](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/FAQ) (or, [Japanese edition](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/FAQ-%28ja%29))
 
 
 Feature
