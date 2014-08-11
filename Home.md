@@ -179,7 +179,7 @@ Please keep in mind below:
     * Windows 7 Ultimate (64bit, Japanese edition) + SP1
     * Windows 8.1 Professional (32bit, Japanese edition)
     * Windows 8.1 Professional (64bit, Japanese edition)
-* The system includes `lib/kclv.polyfill.js`, a bridge library, to absorb the difference of specification between it and the latest ECMAScript.
+* The system includes `lib/polyfill.js`, a bridge library, to absorb the difference of specification between it and the latest ECMAScript.
 * Since the system is/maybe compliant with the specification of latest ECMAScript, that you run it at *node.js* is not impossible, if you rewrite some processes about *ActiveX* .
 * Your environment should be connected to the Internet for loading external libraries, when you run the system and you browse a outputted chart file.
 

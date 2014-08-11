@@ -124,7 +124,7 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * Windows 7 Ultimate （64ビット, 日本語版） + SP1
     * Windows 8.1 Professional （32ビット, 日本語版）
     * Windows 8.1 Professional （64ビット, 日本語版）
-* 最新の *ECMAScript* との仕様の相違点を吸収するため、橋渡し用のライブラリーとして `lib/kclv.polyfill.js` を同梱しています。
+* 最新の *ECMAScript* との仕様の相違点を吸収するため、橋渡し用のライブラリーとして `lib/polyfill.js` を同梱しています。
 * *ECMAScript* 仕様に準拠している（つもりな）ので、一部の *ActiveX* 系の処理を書き換えれば、 *node.js* で稼働することも不可能ではありません。
 * なお、このスクリプト実行時や、出力されたグラフ ファイルの閲覧時には、外部スクリプト ライブラリーの読み込みのために、インターネットに接続されている必要があります。
 
