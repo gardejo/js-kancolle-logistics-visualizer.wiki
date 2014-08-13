@@ -70,9 +70,10 @@ directives: [
     * `directives.*.agent`
         * 入力として用いるログ ファイルを生成したエージェント（専用ブラウザーやプロキシーなど）を指定します。
         * 型: `string`
+            * `"Manual"`でエージェントなし（手入力したログを使う）
             * `"Logbook"`で *航海日誌*
-            * `"KCRDB"`で *KCRDB*
             * `"SandanshikiKanpan"`で *三段式甲板*
+            * `"KCRDB"`で *KCRDB*
     * `directives.*.relation`
         * グラフ化する情報（データ）の種類を指定します。
         * 型: `string`
@@ -106,16 +107,18 @@ directives: [
     * `null`を指定した場合には、`false`を指定したものとして取り扱われます。
     * GUIで（`wscript.exe`で）実行した場合にはダイアログ ボックスに、CLIで（`cscript.exe`で）実行した場合には標準出力に、それぞれ表示します。
 * `agent`: エージェント（専用ブラウザーやプロキシーなど）の設定です。
-    * `agent.KCRDB`: *KCRDB* の設定です。 *KCRDB* を使わない場合は **省略可能** です。
-        * `agent.KCRDB.path`: パスの設定です。
-            * `agent.KCRDB.path.Materials`
+    * `agent.Manual`: 手入力したログのための設定です。手入力したログを使わない場合は **省略可能** です。
+        * `agent.Manual.path`: パスの設定です。
+            * `agent.Manual.path.Materials`
                 * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-materialhistory.log"`としています。
-            * `agent.KCRDB.path.Ships`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"./materials.csv"`としています。
+                    * 配布物に同梱しているログファイルの見本は`"./materials-sample.csv"`にありますので、ファイル名を変えるなどしてお使いいただけます。
+            * `agent.Manual.path.Ships`
                 * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
-                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-ships.csv"`としています。
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"./ships.csv"`としています。
+                    * 配布物に同梱しているログファイルの見本は`"./ships-sample.csv"`にありますので、ファイル名を変えるなどしてお使いいただけます。
     * `agent.Logbook`: *航海日誌* の設定です。 *航海日誌* を使わない場合は **省略可能** です。
         * `agent.Logbook.path`: パスの設定です。
             * `agent.Logbook.path.Materials`
@@ -133,6 +136,16 @@ directives: [
                     * `"Fuel"`（燃料）・`"Ammunition"`（弾薬）・`"Steel"`（鋼材）・`"Bauxite"`（ボーキサイト）・`"Repair"`（高速修復材）・`"Construction"`（高速建造材）・`"Development"`（開発資材）のそれぞれについて指定します。
                 * 型: `string`
                     * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"%LocalAppData%/SandanshikiKanpan.*.0.4.dat"`としています。
+    * `agent.KCRDB`: *KCRDB* の設定です。 *KCRDB* を使わない場合は **省略可能** です。
+        * `agent.KCRDB.path`: パスの設定です。
+            * `agent.KCRDB.path.Materials`
+                * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
+                * 型: `string`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-materialhistory.log"`としています。
+            * `agent.KCRDB.path.Ships`
+                * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
+                * 型: `string`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../KCRDB/KCRDB-ships.csv"`としています。
 * `relation`: データの設定です。
     * `relation.values`: **省略可能**
         * グラフに描画する数値について、ある時点のある資材について複数の値がログ ファイルに記述されている場合（ *KCRDB* の資材履歴など）に、どの値を使うかを指定します。
