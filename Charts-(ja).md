@@ -59,6 +59,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 基本資材（燃料・弾薬・鋼材・ボーキサイト）と高速修復材の折れ線グラフ
 
+* 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Resources" }`
@@ -78,6 +79,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 消耗品（高速修復材・高速建造材・開発資材）の折れ線グラフ
 
+* 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
@@ -119,6 +121,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 開発資材のローソク足グラフ（週足）
 
+* 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
@@ -127,6 +130,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 燃料のローソク足グラフ（日足）
 
+* 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
@@ -147,6 +151,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の陣容の風船図（艦種毎の育成状況）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
 
@@ -169,6 +174,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の練度（レヴェル）の柱状グラフ（ヒストグラム）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 
@@ -196,6 +202,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の練度（レヴェル）の散布図（着任の昇順表示）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 
@@ -203,6 +210,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の練度（レヴェル）の散布図（経験値の降順表示）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 
@@ -210,6 +218,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の経験値の散布図（着任の昇順表示）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 
@@ -217,6 +226,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ##### 例: 艦娘の経験値の散布図（経験値の降順表示）
 
+* 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 
