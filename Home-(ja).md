@@ -150,6 +150,8 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
     * ほとんどの場合は予め存在していますので、この手順は不要です。
     * 判らなければ、この手順は一旦飛ばしてください。
 2. [配布物（圧縮ファイル）](https://github.com/gardejo/js-kancolle-logistics-visualizer/archive/v0.1.2-alpha.zip)を適当な場所へ展開（解凍）します。
+    * 配布用の圧縮ファイルは、[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)のページからもリンクを張っています。
+        * GitHubの[KCLVホーム ページ](https://github.com/gardejo/js-kancolle-logistics-visualizer)の`Download ZIP`などのボタンからダウンロードできる圧縮ファイル（`js-kancolle-visualizer-*.zip）は、 **開発者向け** のスナップ ショットです。これをダウンロード・展開（解凍）しても、開発環境（Git・Node.jsなど）がなければ実行できませんので、お気を付けください。
     * ヴァージョン アップの際は、[リリース ノート](https://github.com/gardejo/js-kancolle-logistics-visualizer/releases)で特別な言及がなければ、ファイルを全て上書きコピーしてください。
         * 設定ファイル`configuration.json`や雛形ディレクトリー（フォルダー）`template`を **カスタマイズしている場合** には、それらは **上書きしない** でください。
         * 設定ファイルの仕様に変更がある（カスタマイズしている設定ファイルを書き換える必要がある）場合は、その旨をリリース ノートで言及します。
@@ -162,29 +164,31 @@ Note: [English edition](https://github.com/gardejo/js-kancolle-logistics-visuali
 ```
 C:\path\to\kancolle\
     KCLV\
-        visualizer.wsf
-        configuration.json
-        chart\
+        visualizer.wsf ← 本体（これを実行します）
+        configuration.json ← 設定ファイル
+        chart\ ← グラフの出力先のフォルダー
             ...
-        template\
+        template\ ← グラフの雛形のフォルダー
             ...
         lib\
             kclv.js
             polyfill.js
+        materials.csv ← 手動入力の資材履歴（任意）
+        ships.csv ← 手動入力の艦娘一覧（任意）
         LICENSE
         README.html
-    KCRDB\
+    KCRDB\ ← KCRDBのフォルダー（任意）
         KCRDB.exe
-        KCRDB-materialhistory.log
-        KCRDB-shiplist.csv
+        KCRDB-materialhistory.log ← KCRDBの資材履歴（自動出力）
+        KCRDB-shiplist.csv ← KCRDBの艦娘一覧（手動出力）
         ...
-    logbook\
+    logbook\ ← 航海日誌のフォルダー（任意）（ログ出力先は設定で変更可）
         logbook.jar
-        資材ログ.csv
-        所有艦娘一覧.csv
+        資材ログ.csv ← 航海日誌の資材履歴（自動出力）
+        所有艦娘一覧.csv ← 航海日誌の艦娘一覧（手動出力）
         ...
 %LocalAppData%\
-    SandanshikiKanpan\
+    SandanshikiKanpan\ ← 三段式甲板のログ出力先フォルダー（任意）
         log\
             bauxite.0.4.dat
             bucket.0.4.dat
@@ -198,6 +202,8 @@ C:\path\to\kancolle\
 
 使い方
 ------
+
+※現在公開している最新版は`0.1.2-alpha`です。手動入力したログ ファイルを取り扱えるのは、次のヴァージョン`0.2.0-alpha`以降です。この記述はヴァージョン`0.2.0-alpha`の公開時に削除します。
 
 1. 処理したいログ ファイルを用意します。
     * 手入力の場合
