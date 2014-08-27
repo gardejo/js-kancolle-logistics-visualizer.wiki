@@ -218,6 +218,23 @@ directives: [
             * `false`で陰線（塗り潰し）として描画します。
         * 省略した場合や、`null`を指定した場合には、`false`を指定したものとして取り扱われます。
         * 東アジア圏（日・中/台・韓など）では`true`が[妥当です](https://en.wikipedia.org/wiki/Candlestick_chart#Candlestick_chart_topics)。一方、その他の地域では`false`が妥当です。
+    * `chart.Materials`: 資材（基本資材と消耗品）共通の設定です。
+        * `chart.Materials.Horizontal`: **省略可能** 横軸（日時）の設定です。
+            * `chart.Materials.Horizontal.step`: **省略可能** **`0.2.0-alpha`以降**
+                * 縦線（横軸の格子線）の刻み値を指定します。
+                * 型: `string`
+                    * `"Daily"`で一日（午前0時）ごと
+                    * `"Weekly"`で月曜日（午前0時）ごと
+                    * `"Monthly"`で一月（各月一日午前0時）ごと
+                    * `"Yearly"`で一年（元旦の午前0時）ごと
+                * 省略した場合や、`null`を指定した場合、グラフの描画範囲に合わせて適切な刻み値が採用されます。
+                    * グラフの範囲が中長期にわたる場合、`"Weekly"`とすることをお勧めします。
+            * `chart.Materials.Horizontal.minorGridlines`: **省略可能** **`0.2.0-alpha`以降**
+                * 縦線（横軸の格子線）の間に挟む縦補助線（横軸の補助格子線）の数を指定します。
+                * 型: `number`
+                    * 7分割したい場合は、`6`を指定します。
+                * 省略した場合や、`0`または`null`を指定した場合には、横補助線を描画しません。
+                * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`6`としています。`chart.Materials.horizontal.step`の`"Weekly"`と組み合わせることで、1週毎に縦線を、1日毎に縦補助線を、それぞれ引いています。
     * `chart.Resources`: 資材履歴グラフ（折れ線グラフとローソク足グラフ）の設定です。
         * `chart.Resources.withRepair`: **省略可能**
             * 資材履歴の折れ線グラフの出力を2軸にする（高速修復材（バケツ）の表示を追加する）かどうかを指定します。
