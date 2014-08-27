@@ -222,6 +222,7 @@ directives: [
         * `chart.Materials.Horizontal`: **省略可能** 横軸（日時）の設定です。
             * `chart.Materials.Horizontal.step`: **省略可能** **`0.2.0-alpha`以降**
                 * 縦線（横軸の格子線）の刻み値を指定します。
+                    * `chart.continuous`が`true`の場合のみ作用します。
                 * 型: `string`
                     * `"Daily"`で一日（午前0時）ごと
                     * `"Weekly"`で月曜日（午前0時）ごと
