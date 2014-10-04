@@ -64,7 +64,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 
-![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Resources.png)
+![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Line.Resources.ja.png)
 
 ヴァージョン`0.2.0-alpha`からは、基本資材を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
 
@@ -84,7 +84,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 
-![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Line.Consumables.png)
+![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Line.Consumables.ja.png)
 
 ヴァージョン`0.2.0-alpha`からは、消耗品を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
 
@@ -126,7 +126,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 
-![Candlestick chart of weekly fluctuations of development material](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Development,Weekly.png)
+![Candlestick chart of weekly fluctuations of development material](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Candlestick.Development,Weekly.ja.png)
 
 ##### 例: 燃料のローソク足グラフ（日足）
 
@@ -135,7 +135,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 
-![Candlestick chart of daily fluctuations of fuel](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Materials.Candlestick.Fuel,Daily.png)
+![Candlestick chart of daily fluctuations of fuel](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Candlestick.Fuel,Daily.ja.png)
 
 
 ### 艦娘
@@ -155,7 +155,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
 
-![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Bubble.png)
+![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Bubble.ja.png)
 
 #### 柱状グラフ（ヒストグラム）
 
@@ -178,7 +178,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 
-![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Histogram.Levels.png)
+![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Histogram.Levels.ja.png)
 
 #### 散布図
 
@@ -206,7 +206,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 
-![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Arrival.png)
+![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Arrival.ja.png)
 
 ##### 例: 艦娘の練度（レヴェル）の散布図（経験値の降順表示）
 
@@ -214,7 +214,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 
-![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Levels,Experiences.png)
+![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Experiences.ja.png)
 
 ##### 例: 艦娘の経験値の散布図（着任の昇順表示）
 
@@ -222,7 +222,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 
-![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Arrival.png)
+![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Arrival.ja.png)
 
 ##### 例: 艦娘の経験値の散布図（経験値の降順表示）
 
@@ -230,7 +230,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 
-![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/Ships.Scatter.Experiences,Experiences.png)
+![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Experiences.ja.png)
 
 
 グラフの便利な使い方
