@@ -194,7 +194,7 @@ directives: [
             * `false`で再描画しません。ウィンドウ サイズが変化した時に、グラフを再描画したい場合は、グラフ ファイルを手動で再読込します。
         * 特定のブラウザーで特定の設定がなされていると、再描画のループが発生しえます。その場合には閲覧に堪えないため、この設定を無効（`false`）にしてください。
         * 省略した場合や、`null`を指定した場合には、`false`を指定したものとして取り扱われます。
-    * `chart.continuous`: **省略可能** **`0.2.0-alpha`以降**
+    * `chart.continuous`: **省略可能** **`0.2.0-beta`以降**
         * 資材グラフ（折れ線グラフとローソク足グラフ）について、横軸（時間軸）の間隔を一定にするかどうかを指定します。
         * 型: `boolean`
             * `true`で連続値（時間軸を一定にする）として描画します。
@@ -220,7 +220,7 @@ directives: [
         * 東アジア圏（日・中/台・韓など）では`true`が[妥当です](https://en.wikipedia.org/wiki/Candlestick_chart#Candlestick_chart_topics)。一方、その他の地域では`false`が妥当です。
     * `chart.Materials`: 資材（基本資材と消耗品）共通の設定です。
         * `chart.Materials.Horizontal`: **省略可能** 横軸（日時）の設定です。
-            * `chart.Materials.Horizontal.step`: **省略可能** **`0.2.0-alpha`以降**
+            * `chart.Materials.Horizontal.step`: **省略可能** **`0.2.0-beta`以降**
                 * 縦線（横軸の格子線）の刻み値を指定します。
                     * `chart.continuous`が`true`の場合のみ作用します。
                 * 型: `string`
@@ -230,7 +230,7 @@ directives: [
                     * `"Yearly"`で一年（元旦の午前0時）ごと
                 * 省略した場合や、`null`を指定した場合、グラフの描画範囲に合わせて適切な刻み値が採用されます。
                     * グラフの範囲が中長期にわたる場合、`"Weekly"`とすることをお勧めします。
-            * `chart.Materials.Horizontal.minorGridlines`: **省略可能** **`0.2.0-alpha`以降**
+            * `chart.Materials.Horizontal.minorGridlines`: **省略可能** **`0.2.0-beta`以降**
                 * 縦線（横軸の格子線）の間に挟む縦補助線（横軸の補助格子線）の数を指定します。
                 * 型: `number`
                     * 7分割したい場合は、`6`を指定します。
@@ -335,7 +335,7 @@ directives: [
             * 型: `number`
                 * `0`（全ての艦娘を表示）・`1`（レヴェル1以下の艦娘を非表示／レヴェル1超（2以上）の艦娘のみ表示）など
             * 省略した場合や、`null`を指定した場合には、`0`を指定したものとして取り扱われます。
-        * `chart.Ships.backups`: **省略可能** **`0.2.0-alpha`以降**
+        * `chart.Ships.backups`: **省略可能** **`0.2.0-beta`以降**
             * **玄人向けの設定です。** 風船図（バブル チャート）から除外したい「控えの艦娘」を、艦娘のID（`api_id`）で指定します。
                 * IDはログや散布図のツール ティップで確認できます。
                 * この指定は艦娘の練度（レヴェル）に基づく指定`chart.Ships.mothballLevel`と重複します。

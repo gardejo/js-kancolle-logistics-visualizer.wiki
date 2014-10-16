@@ -66,7 +66,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ![Line chart of history of resources and repair](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Line.Resources.ja.png)
 
-ヴァージョン`0.2.0-alpha`からは、基本資材を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
+ヴァージョン`0.2.0-beta`からは、基本資材を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
 
 * 燃料: `"Fuel"`
 * 弾薬: `"Ammunition"`
@@ -86,7 +86,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 ![Line chart of history of consumables](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Materials.Line.Consumables.ja.png)
 
-ヴァージョン`0.2.0-alpha`からは、消耗品を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
+ヴァージョン`0.2.0-beta`からは、消耗品を個別にグラフ化できるようになりました。`"option"`に以下のいずれかを指定すると、当該資材のみの折れ線グラフを出力できます。
 
 * 高速修復材（バケツ）: `"Repair"`
 * 高速建造材（バーナー）: `"Construction"`
