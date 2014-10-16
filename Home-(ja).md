@@ -203,8 +203,6 @@ C:\path\to\kancolle\
 使い方
 ------
 
-※現在公開している最新版は`0.1.2-alpha`です。手動入力したログ ファイルを取り扱えるのは、次のヴァージョン`0.2.0-alpha`以降です。この記述はヴァージョン`0.2.0-alpha`の公開時に削除します。
-
 1. 処理したいログ ファイルを用意します。
     * 手入力の場合
         * *[Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations-%28ja%29)* を参照して、資材履歴や艦娘一覧を所定の書式（CSV）で記述し、例えば`materials.csv`や`ships.csv`などのファイルに保存します。
