@@ -220,7 +220,7 @@ C:\path\to\kancolle\
 2. `visualizer.wsf`ファイルをダブル クリックします。
 3. `chart` ディレクトリー（フォルダー）に出力されたグラフ ファイルを開いて、グラフを閲覧します。
 
-註: CLI（コマンド ライン インターフェース）でも操作できます。
+註: [CLI（コマンド ライン インターフェース）](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Command-Lines-%28ja%29)でも操作できます。
 
 
 アンインストール
