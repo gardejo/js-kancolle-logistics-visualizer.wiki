@@ -81,6 +81,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 
@@ -123,6 +124,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 
@@ -132,6 +134,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * 三段式甲板: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 
@@ -153,6 +156,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
 
 ![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Bubble.ja.png)
@@ -176,6 +180,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 
 ![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Histogram.Levels.ja.png)
@@ -204,6 +209,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 
 ![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Arrival.ja.png)
@@ -212,6 +218,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 
 ![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Experiences.ja.png)
@@ -220,6 +227,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 
 ![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Arrival.ja.png)
@@ -228,6 +236,7 @@ Y軸を2軸にして高速修復材（バケツ）を表示するかどうかは
 
 * 手入力: `{ "agent": "Manual", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *航海日誌*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
+* *航海日誌拡張版*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 
 ![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Experiences.ja.png)

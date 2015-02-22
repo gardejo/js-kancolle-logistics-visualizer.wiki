@@ -36,6 +36,7 @@ Feature
 ##### Line Chart of History of Resources (Fuel, Ammo, Steel and Bauxite) + Instant Repair
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Resources" }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 * *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Resources" }`
 
@@ -44,6 +45,7 @@ Feature
 ##### Line Chart of History of Consumables (Instant Repair, Instant Construction and Development Material)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 * *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Line", "option": "Consumables" }`
 
@@ -52,6 +54,7 @@ Feature
 ##### Weekly Candlestick Chart of Development Material
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 * *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Development", "Weekly"] }`
 
@@ -60,6 +63,7 @@ Feature
 ##### Daily Candlestick Chart of Fuel
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 * *Sandanshiki Kanpan*: `{ "agent": "SandanshikiKanpan", "relation": "Materials", "chart": "Candlestick", "option": ["Fuel", "Daily"] }`
 
@@ -71,6 +75,7 @@ Feature
 ##### Bubble Chart of Bench Strength (Condition of ships training by ship classification)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Bubble", "option": null }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Bubble", "option": null }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Bubble", "option": null }`
 
 ![Bubble Chart of Bench Strength](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Bubble.en.png)
@@ -78,6 +83,7 @@ Feature
 ##### Histogram of Levels of Ships
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Histogram", "option": "Levels" }`
 
 ![Histogram of levels of ships](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Histogram.Levels.en.png)
@@ -85,6 +91,7 @@ Feature
 ##### Scatter Chart of Levels of Ships (Ascendant of Arrival)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Arrival"] }`
 
 ![Scatter chart of levels of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Arrival.en.png)
@@ -92,6 +99,7 @@ Feature
 ##### Scatter Chart of Levels of Ships (Descendant of Experience Points)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Levels", "Experiences"] }`
 
 ![Scatter chart of levels of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Levels,Experiences.en.png)
@@ -99,6 +107,7 @@ Feature
 ##### Scatter Chart of Experience Points of Ships (Ascendant of Arrival)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Arrival"] }`
 
 ![Scatter chart of experiences of ships, ascendant of arrival](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Arrival.en.png)
@@ -106,6 +115,7 @@ Feature
 ##### Scatter Chart of Experience Points of Ships (Descendant of Experience Points)
 
 * *Logbook*: `{ "agent": "Logbook", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
+* *Logbook Expanded Edition*: `{ "agent": "LogbookEx", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 * *KCRDB*: `{ "agent": "KCRDB", "relation": "Ships", "chart": "Scatter", "option": ["Experiences", "Experiences"] }`
 
 ![Scatter chart of experiences of ships, descendant of experiences](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/image/chart/0.2.0/Ships.Scatter.Experiences,Experiences.en.png)
@@ -144,7 +154,7 @@ Usage
 1. Prepare log files for visualization.
     * If you use manually inputted log:
         * Fill out designated forms as a materials history and a ships roster, and save `materials.csv` and `ships.csv` with reference to *the [Wiki](https://github.com/gardejo/js-kancolle-logistics-visualizer/wiki/Relations) page*.
-    * If you use *Logbook*:
+    * If you use *Logbook* or *Logbook Expanded Edition*:
         * Materials log was outputted automatically as `資材ログ.csv`.
         * Output ships roster manually as `所有艦娘一覧.csv`.
             * Select `[所有艦娘一覧]` (Roster of owned ships) window - `[ファイル]` (File) menu - `[CSVファイルに保存]` (Output as CSV file) item.

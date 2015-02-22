@@ -72,6 +72,7 @@ directives: [
         * 型: `string`
             * `"Manual"`でエージェントなし（手入力したログを使う）
             * `"Logbook"`で *航海日誌*
+            * `"LogbookEx"`で *航海日誌拡張版*
             * `"SandanshikiKanpan"`で *三段式甲板*
             * `"KCRDB"`で *KCRDB*
     * `directives.*.relation`
@@ -129,6 +130,16 @@ directives: [
                 * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
                 * 型: `string`
                     * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbook/所有艦娘一覧.csv"`としています。
+    * `agent.LogbookEx`: *航海日誌拡張版* の設定です。 *航海日誌拡張版* を使わない場合は **省略可能** です。
+        * `agent.LogbookEx.path`: パスの設定です。
+            * `agent.LogbookEx.path.Materials`
+                * 資材履歴ログ ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
+                * 型: `string`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbookex/資材ログ.csv"`としています。
+            * `agent.LogbookEx.path.Ships`
+                * 艦娘一覧ファイルの[パス](#%E3%83%91%E3%82%B9)を指定します。
+                * 型: `string`
+                    * 配布物に同梱している[設定ファイル（の見本）](https://github.com/gardejo/js-kancolle-logistics-visualizer/blob/master/configuration.json)では`"../logbookex/所有艦娘一覧 1.csv"`としています。
     * `agent.SandanshikiKanpan`: *三段式甲板* の設定です。 *三段式甲板* を使わない場合は **省略可能** です。
         * `agent.SandanshikiKanpan.path`: パスの設定です。
             * `agent.SandanshikiKanpan.path.*`
